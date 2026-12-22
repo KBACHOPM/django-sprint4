@@ -150,3 +150,7 @@ media/
 
 sent_emails/
 
+
+# Local mail and uploaded media
+sent_emails/
+media/
